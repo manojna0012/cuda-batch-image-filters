@@ -1,0 +1,4 @@
+bin/
+data/input/*/
+data/output/*/
+proof_of_execution.zip
