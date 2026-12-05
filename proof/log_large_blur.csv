@@ -1,0 +1,11 @@
+file,width,height,copy_in_ms,kernel_ms,copy_out_ms
+data/input/large/synthetic_2048_0000.pgm,2048,2048,0.99072,0.212864,3.42483
+data/input/large/synthetic_2048_0001.pgm,2048,2048,0.900128,0.13408,3.03894
+data/input/large/synthetic_2048_0002.pgm,2048,2048,0.889504,0.131296,3.01562
+data/input/large/synthetic_2048_0003.pgm,2048,2048,0.899904,0.129984,2.68163
+data/input/large/synthetic_2048_0004.pgm,2048,2048,0.908288,0.137184,2.76278
+data/input/large/synthetic_2048_0005.pgm,2048,2048,0.928416,0.131904,6.70877
+data/input/large/synthetic_2048_0006.pgm,2048,2048,1.91914,0.134464,6.72509
+data/input/large/synthetic_2048_0007.pgm,2048,2048,1.93651,0.136,7.55075
+data/input/large/synthetic_2048_0008.pgm,2048,2048,0.975488,0.135744,6.99875
+data/input/large/synthetic_2048_0009.pgm,2048,2048,0.995328,0.13552,2.86934

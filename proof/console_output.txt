@@ -1,0 +1,56 @@
+=== dataset=small filter=invert ===
+Device: Tesla T4
+Filter: invert | images: 500 | input: data/input/small | output: data/output/small/invert
+Processed 500 images (0.39 megapixels)
+Kernel time: 6.78 ms | GPU time incl. copies: 19.05 ms
+Kernel throughput: 57.8 megapixels/s
+Per-image log written to proof/log_small_invert.csv
+=== dataset=small filter=blur ===
+Device: Tesla T4
+Filter: blur | images: 500 | input: data/input/small | output: data/output/small/blur
+Processed 500 images (0.39 megapixels)
+Kernel time: 6.70 ms | GPU time incl. copies: 17.82 ms
+Kernel throughput: 58.5 megapixels/s
+Per-image log written to proof/log_small_blur.csv
+=== dataset=small filter=sobel ===
+Device: Tesla T4
+Filter: sobel | images: 500 | input: data/input/small | output: data/output/small/sobel
+Processed 500 images (0.39 megapixels)
+Kernel time: 8.75 ms | GPU time incl. copies: 22.70 ms
+Kernel throughput: 44.8 megapixels/s
+Per-image log written to proof/log_small_sobel.csv
+=== dataset=small filter=edges ===
+Device: Tesla T4
+Filter: edges | images: 500 | input: data/input/small | output: data/output/small/edges
+Processed 500 images (0.39 megapixels)
+Kernel time: 9.33 ms | GPU time incl. copies: 21.35 ms
+Kernel throughput: 42.0 megapixels/s
+Per-image log written to proof/log_small_edges.csv
+=== dataset=large filter=invert ===
+Device: Tesla T4
+Filter: invert | images: 10 | input: data/input/large | output: data/output/large/invert
+Processed 10 images (41.94 megapixels)
+Kernel time: 1.10 ms | GPU time incl. copies: 44.08 ms
+Kernel throughput: 37965.5 megapixels/s
+Per-image log written to proof/log_large_invert.csv
+=== dataset=large filter=blur ===
+Device: Tesla T4
+Filter: blur | images: 10 | input: data/input/large | output: data/output/large/blur
+Processed 10 images (41.94 megapixels)
+Kernel time: 1.42 ms | GPU time incl. copies: 58.54 ms
+Kernel throughput: 29557.3 megapixels/s
+Per-image log written to proof/log_large_blur.csv
+=== dataset=large filter=sobel ===
+Device: Tesla T4
+Filter: sobel | images: 10 | input: data/input/large | output: data/output/large/sobel
+Processed 10 images (41.94 megapixels)
+Kernel time: 1.60 ms | GPU time incl. copies: 42.45 ms
+Kernel throughput: 26245.4 megapixels/s
+Per-image log written to proof/log_large_sobel.csv
+=== dataset=large filter=edges ===
+Device: Tesla T4
+Filter: edges | images: 10 | input: data/input/large | output: data/output/large/edges
+Processed 10 images (41.94 megapixels)
+Kernel time: 2.87 ms | GPU time incl. copies: 44.29 ms
+Kernel throughput: 14605.7 megapixels/s
+Per-image log written to proof/log_large_edges.csv
